@@ -2,11 +2,16 @@
 
 Summer 2027 finance internships still open in New York City, for current juniors (class of 2028): banking, trading, quant, hedge funds, private equity, asset management and real estate. MBA and PhD programs are left out, and master's programs have their own section.
 
-**48 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting (it asks for your email the first time). Updated December 31, 2026, once a day. [Search and filter](https://www.bellavego.com/internships/2027-summer/new-york?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-nyc&utm_content=summer-2027-finance-internships-nyc.top-search).
+**48 jobs free to open, no account needed.** Updated December 31, 2026, once a day, from employers' own career sites. Click a title, then Apply on its page opens the original posting (it asks for your email the first time). [Search and filter](https://www.bellavego.com/internships/2027-summer/new-york?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-nyc&utm_content=summer-2027-finance-internships-nyc.top-search).
 
-**Get the ones that fit you by email, free.** [Make a free account](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-nyc&utm_content=summer-2027-finance-internships-nyc.top-account) with Google and say what you want: the work, the city, your class year. We email you new jobs that fit, and you can open every job here up to 3 days early. No card.
+**A free account gets new roles during their first 3 days, plus an email of roles that fit you:** [sign up with Google](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-nyc&utm_content=summer-2027-finance-internships-nyc.top-account). 1 on this list is that new today: [see the title](#new-in-the-last-3-days-1).
 
-Jump to: [Closing soonest](#closing-soonest) · [Investment banking (4)](#investment-banking-4) · [Trading, hedge funds and quant (17)](#trading-hedge-funds-and-quant-17) · [Private equity, credit and venture (7)](#private-equity-credit-and-venture-7) · [Asset management and equity research (9)](#asset-management-and-equity-research-9) · [Real estate (6)](#real-estate-6) · [Master's programs (5)](#masters-programs-5) · [New in the last 3 days (1)](#new-in-the-last-3-days-1)
+**Closing in the next 60 days (3 jobs)**
+
+- **Jan 18** · [2027 Summer Analyst Internship, Housing Affordability](https://www.bellavego.com/jobs/hr-a-advisors-2027-summer-analyst-internship-housing-affordability-1670414?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-nyc&utm_content=summer-2027-finance-internships-nyc.top-closing) · HR&A Advisors · New York, NY · [1 more at HR&A Advisors](https://www.bellavego.com/firms/hr-a-advisors/2027-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-nyc&utm_content=summer-2027-finance-internships-nyc.closing-more)
+- **Jan 31** · [2027 Global Investments Credit Research Intern](https://www.bellavego.com/jobs/aflac-2027-global-investments-credit-research-intern-fe8a8bd?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-nyc&utm_content=summer-2027-finance-internships-nyc.top-closing) · Aflac · New York, NY
+
+Jump to: [Investment banking (4)](#investment-banking-4) · [Trading, hedge funds and quant (17)](#trading-hedge-funds-and-quant-17) · [Private equity, credit and venture (7)](#private-equity-credit-and-venture-7) · [Asset management and equity research (9)](#asset-management-and-equity-research-9) · [Real estate (6)](#real-estate-6) · [Master's programs (5)](#masters-programs-5) · [New in the last 3 days (1)](#new-in-the-last-3-days-1)
 
 **Newest free jobs**
 
@@ -16,7 +21,7 @@ Jump to: [Closing soonest](#closing-soonest) · [Investment banking (4)](#invest
 - [2027 Summer Analyst](https://www.bellavego.com/jobs/burford-capital-2027-summer-analyst-00b911b?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-nyc&utm_content=summer-2027-finance-internships-nyc.top-free) · Burford Capital · New York, NY · posted Dec 16
 - [Research Sales Internship: Summer 2027](https://www.bellavego.com/jobs/susquehanna-international-group-research-sales-internship-summer-2027-36924fe?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-nyc&utm_content=summer-2027-finance-internships-nyc.top-free) · Susquehanna International Group · New York, NY · posted Dec 16
 
-**A free account opens 1 newer job now**, up to 3 days before it is free here: [see today's roles](https://www.bellavego.com/internships/2027-summer/new-york?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-nyc&utm_content=summer-2027-finance-internships-nyc.top-new) or [the titles below](#new-in-the-last-3-days-1). Sign in with Google, no card.
+**Closest lists:** [Summer 2027 Investment Banking Internships](https://github.com/bellavego/summer-2027-investment-banking-internships) · [Summer 2027 Private Equity, Hedge Fund and Asset Management Internships](https://github.com/bellavego/summer-2027-private-equity-internships) · [Summer 2027 Sales and Trading and Hedge Fund Internships](https://github.com/bellavego/summer-2027-sales-and-trading-internships) · [Summer 2027 Asset Management and Equity Research Internships](https://github.com/bellavego/summer-2027-asset-management-internships) · [Summer 2028 Finance Internships in New York](https://github.com/bellavego/summer-2028-finance-internships-nyc) · [New York City Finance Jobs](https://github.com/bellavego/nyc-finance-jobs)
 
 **Want more than this list?** [Every summer 2027 finance and law internship on our board](https://github.com/bellavego/summer-2027-internships-finance-law).
 
@@ -28,16 +33,7 @@ Jump to: [Closing soonest](#closing-soonest) · [Investment banking (4)](#invest
 
 **Other lists.** Finance: [Summer 2027 internships](https://github.com/bellavego/summer-2027-internships-finance-law), [Summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships), [First jobs](https://github.com/bellavego/finance-new-grad-2027). Law: [1L summer 2027](https://github.com/bellavego/1l-summer-associate-2027), [1L and 2L summer associate programs](https://github.com/bellavego/law-summer-associate-2027), [Legal internships](https://github.com/bellavego/summer-2027-legal-internships). Real estate: [Summer 2027 internships](https://github.com/bellavego/summer-2027-real-estate-internships), [Internships and first jobs](https://github.com/bellavego/real-estate-internships-entry-level).
 
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/summer-2027-finance-internships-nyc/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20). If this list helps, star it so you can find it again.
-
-## Closing soonest
-
-| Closes | Employer | Roles |
-|---|---|---|
-| Jan 18 | HR&A Advisors | [2027 Summer Analyst Internship, Housing Affordability](https://www.bellavego.com/jobs/hr-a-advisors-2027-summer-analyst-internship-housing-affordability-1670414?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-nyc&utm_content=summer-2027-finance-internships-nyc.closing)<br>[2027 Summer Analyst Internship, Vital Places](https://www.bellavego.com/jobs/hr-a-advisors-2027-summer-analyst-internship-vital-places-a55eae0?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-nyc&utm_content=summer-2027-finance-internships-nyc.closing) |
-| Jan 31 | Aflac | [2027 Global Investments Credit Research Intern](https://www.bellavego.com/jobs/aflac-2027-global-investments-credit-research-intern-fe8a8bd?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-nyc&utm_content=summer-2027-finance-internships-nyc.closing) |
-
-Dates are the ones employers state in their own postings; most state none. [All deadlines](https://www.bellavego.com/deadlines?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-nyc&utm_content=summer-2027-finance-internships-nyc.deadlines).
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/summer-2027-finance-internships-nyc/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## Investment banking (4)
 
@@ -158,4 +154,4 @@ Membership adds the newest roles, 3 days before they are free here, and up to tw
 - [All lists](https://github.com/bellavego?tab=repositories)
 
 ---
-Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-nyc&utm_content=summer-2027-finance-internships-nyc.footer), a job board for finance, law and real estate. Star this list to find it again. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/summer-2027-finance-internships-nyc/issues/new).
+Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-nyc&utm_content=summer-2027-finance-internships-nyc.footer), a job board for finance, law and real estate. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/summer-2027-finance-internships-nyc/issues/new).
