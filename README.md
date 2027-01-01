@@ -19,6 +19,8 @@ Summer 2027 finance internships still open in New York City, for current juniors
 - **Jan 18** · [2027 Summer Analyst Internship, Housing Affordability](https://www.bellavego.com/jobs/hr-a-advisors-2027-summer-analyst-internship-housing-affordability-1670414?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-nyc&utm_content=summer-2027-finance-internships-nyc.top-closing) · HR&A Advisors · New York, NY · $72K yearly rate · [1 more at HR&A Advisors](https://www.bellavego.com/firms/hr-a-advisors/2027-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-nyc&utm_content=summer-2027-finance-internships-nyc.closing-more)
 - **Jan 31** · [2027 Global Investments Credit Research Intern](https://www.bellavego.com/jobs/aflac-2027-global-investments-credit-research-intern-fe8a8bd?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-nyc&utm_content=summer-2027-finance-internships-nyc.top-closing) · Aflac · New York, NY · $39K-$73K yearly rate
 
+**Coming back to this list?** Bookmark it. [Put closing dates in your calendar](https://github.com/bellavego/finance-internship-deadlines-calendar). [Copy the spreadsheet tracker](https://github.com/bellavego/finance-internship-tracker).
+
 Jump to: [Investment banking (4)](#investment-banking-4) · [Trading, hedge funds and quant (16)](#trading-hedge-funds-and-quant-16) · [Private equity, credit and venture (8)](#private-equity-credit-and-venture-8) · [Asset management and equity research (8)](#asset-management-and-equity-research-8) · [Real estate (6)](#real-estate-6) · [Wealth management (1)](#wealth-management-1) · [Master's programs (5)](#masters-programs-5) · [New in the last 3 days (1)](#new-in-the-last-3-days-1)
 
 **Closest lists:** [Summer 2027 Investment Banking Internships](https://github.com/bellavego/summer-2027-investment-banking-internships) · [Summer 2027 Private Equity, Hedge Fund and Asset Management Internships](https://github.com/bellavego/summer-2027-private-equity-internships) · [Summer 2027 Sales and Trading and Hedge Fund Internships](https://github.com/bellavego/summer-2027-sales-and-trading-internships) · [Summer 2027 Asset Management and Equity Research Internships](https://github.com/bellavego/summer-2027-asset-management-internships) · [Summer 2028 Finance Internships in New York](https://github.com/bellavego/summer-2028-finance-internships-nyc) · [New York City Finance Jobs](https://github.com/bellavego/nyc-finance-jobs)
@@ -130,7 +132,7 @@ These are the newest roles on our board. Each opens to everyone on the date in i
 
 **Employers with the most open roles:** JPMorgan Chase (3), Point72 (3), Susquehanna International Group (3), iCapital (3), Advantage Capital (2), BlackRock (2). 35 postings state pay and 3 state a closing date.
 
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/summer-2027-finance-internships-nyc/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/summer-2027-finance-internships-nyc/issues/new?template=role.yml).
 
 ## How to read this list
 
@@ -141,7 +143,9 @@ These are the newest roles on our board. Each opens to everyone on the date in i
 ## Free tools
 
 - Google Sheet: paste `=IMPORTDATA("https://www.bellavego.com/feeds/opened.csv")` into cell A1 to list each firm and the day it opened ([how it works](https://www.bellavego.com/tracker?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-nyc&utm_content=summer-2027-finance-internships-nyc.sheet)).
-- [Recruiting calendar](https://www.bellavego.com/recruiting-calendar?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-nyc&utm_content=summer-2027-finance-internships-nyc.calendar) for Google, Apple or Outlook.
+- [Finance internship tracker](https://github.com/bellavego/finance-internship-tracker): a spreadsheet for Excel and Google Sheets with the open programs filled in.
+- [Internship deadlines calendar](https://github.com/bellavego/finance-internship-deadlines-calendar): closing dates for Google, Apple or Outlook.
+- [Recruiting calendar](https://www.bellavego.com/recruiting-calendar?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-nyc&utm_content=summer-2027-finance-internships-nyc.calendar) for Google, Apple or Outlook, with the day each employer opened.
 - [Who is hiring in finance and law right now](https://www.bellavego.com/answers?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-nyc&utm_content=summer-2027-finance-internships-nyc.answers).
 
 Membership adds the newest roles, 3 days before they are free here, and up to two emails a day with roles that fit you. [See today's roles](https://www.bellavego.com/internships/2027-summer/new-york?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-nyc&utm_content=summer-2027-finance-internships-nyc.trial). Free with a Google account, no card.
